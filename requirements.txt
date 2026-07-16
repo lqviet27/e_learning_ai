@@ -1,0 +1,23 @@
+# PaddlePaddle 3.x (CPU) — model inference format is .json + .pdiparams
+paddlepaddle>=3.0.0
+
+# PaddleOCR — compatible with PP-OCRv5 and Paddle 3.x
+paddleocr>=2.9.0
+
+# Image processing
+opencv-python>=4.8.0
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# API server (for later integration)
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9
+pydantic>=2.0.0
+
+# Vocab chatbot
+# sentence-transformers>=2.2.0
+jamdict>=0.1a11.post2
+jamdict-data>=1.5
+scipy>=1.10.0
+scikit-learn>=1.2.0

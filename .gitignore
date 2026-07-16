@@ -1,0 +1,74 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Environment files
+.env
+.env.*
+
+# Large archives and downloads
+*.tar
+*.tar.gz
+*.zip
+*.tgz
+
+# Jupyter Notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# Test images & datasets (may contain copyrighted exam content)
+test_images/
+small_kana_synthetic/
+
+# Evaluation data and outputs
+data_evalu_ocr/
+data_evalu_ocr_ground_truth/
+evaluation_results.json
+ground_truth.json
+
+# OCR visualisation outputs
+*_ocr_result.jpg
+*_ocr_result.png
+
+# IDEs and local tools
+.idea/
+.vscode/
+*.swp
+
+# PaddleOCR downloaded models (auto-cached in ~/.paddleocr)
+# These are downloaded automatically; no need to commit.
+
+# Model checkpoints (large binary files)
+det_jlpt_model/
+PP-OCRv5_server_det_infer/
+PP-OCRv5_server_rec_infer/
+ppocrv5_jp_rec_finetuned/
+
+data/
+
+# Unused sentence embeddings files (not used in production, very large)
+vocab_embeddings.npy
+vocab_id_map.npy
+
+# Markdown documentation files
+*.md
+
+# Test scripts and evaluation scripts
+test_*.py
+envTest.py
+evaluate_postprocessor.py
+
+# Data preparation, generation, and build scripts
+build_*.py
+generate_*.py
+prepare_*.py
+sync_*.sh
+
+# Raw text files
+*.txt
+!requirements.txt
